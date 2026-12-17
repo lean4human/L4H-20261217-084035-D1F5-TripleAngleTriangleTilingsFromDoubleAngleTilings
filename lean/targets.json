@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-084035-D1F5-TripleAngleTriangleTilingsFromDoubleAngleTilings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4fbd6d543a10997b4d904d44b227d36796739ed7508956ee585a84a43db46423",
+      "source": {
+        "revision": "0bc3e93dbaf5deb8f508823916582a7c7e749942",
+        "path": "README.md",
+        "sha256": "d7a0e757c89f5b8880637fe4d4f628cd342171063eff7be21c4d3465c3597b34",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Section 5, Proposition 11, heading and hypothesis on printed and PDF p. 11, conclusions (1) and (2) and proof with Figure 12 on p. 12. Section 2.1, p. 3, gives the integral tile normalization. Table 1, p. 13, gives examples of both constructions.",
+        "prior_credit": "Yan X Zhang proves the two conditional congruent tilings in Proposition 11 by the dissection in Figure 12 and exchange of the shorter tile sides. Zhang reproduces Beeson’s angle-type table in Figure 1 and credits Laczkovich’s Theorem 4.1 and the earlier construction outline for similar triangles."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose a triangle with side lengths $((a+2b)am,(b+2a)bm,c^2m)$ admits a tiling by copies of the tile $(a,b,c)$. Then both of the following tilings exist.\n\n1. A triangle with side lengths $(c^2m,(a+2b)mc,3(a+b)mb)$ and opposite angles $(\\alpha,2\\alpha,3\\beta)$ in that order admits a tiling by exactly $3m^2(a+2b)(a+b)$ copies of the tile.\n2. A triangle with side lengths $(c^2m,(b+2a)mc,3(a+b)ma)$ and opposite angles $(\\beta,2\\beta,3\\alpha)$ in that order admits a tiling by exactly $3m^2(2a+b)(a+b)$ copies of the tile.",
+          "title": "Zhang’s triple-angle triangle tilings from a double-angle tiling",
+          "value": "The statement fixes the exact side lengths and tile counts for both triple-angle triangles obtainable by this construction from a tiled double-angle triangle in the setting of Erdős Problem 634."
+        },
+        "zh": {
+          "statement": "若一个边长为 $((a+2b)am,(b+2a)bm,c^2m)$ 的三角形可由铺块 $(a,b,c)$ 的全等副本铺满，则以下两种铺砌都存在。\n\n1. 存在一个三角形，边长为 $(c^2m,(a+2b)mc,3(a+b)mb)$，各边的对角依次为 $(\\alpha,2\\alpha,3\\beta)$，可由恰好 $3m^2(a+2b)(a+b)$ 个全等铺块铺满。\n2. 存在一个三角形，边长为 $(c^2m,(b+2a)mc,3(a+b)ma)$，各边的对角依次为 $(\\beta,2\\beta,3\\alpha)$，可由恰好 $3m^2(2a+b)(a+b)$ 个全等铺块铺满。",
+          "title": "Zhang 由倍角三角形铺砌构造三倍角三角形铺砌",
+          "value": "本命题精确给出埃尔德什第 634 题中从已铺砌的倍角三角形构造出的两个三倍角三角形的边长和铺块数。"
+        }
+      }
+    }
+  }
 }
